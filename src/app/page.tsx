@@ -5,6 +5,7 @@ import Features from "@/components/landing/Features";
 import HowItWorks from "@/components/landing/HowItWorks";
 import Stats from "@/components/landing/Stats";
 import Testimonials from "@/components/landing/Testimonials";
+import Pricing from "@/components/landing/Pricing";
 
 export default function HomePage() {
   return (
@@ -18,6 +19,7 @@ export default function HomePage() {
         <HowItWorks />
         <Stats />
         <Testimonials />
+        <Pricing />
       </main>
     </>
   );
