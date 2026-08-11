@@ -91,15 +91,16 @@ export default function Footer() {
               className="inline-flex items-center gap-3"
             >
               {/* Nexora Logo */}
-              <div className="relative h-12 w-12 overflow-hidden rounded-xl">
-                <Image
-                  src="/Nexora.png"
-                  alt="Nexora logo"
-                  fill
-                  priority
-                  className="object-contain"
-                />
-              </div>
+              <div className="relative h-12 w-12">
+  <Image
+    src="/Nexora.png"
+    alt="Nexora logo"
+    fill
+    priority
+    sizes="48px"
+    className="object-contain"
+  />
+</div>
 
               <span className="text-xl font-bold tracking-tight">
                 NexaInterview
